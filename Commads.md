@@ -32,7 +32,7 @@ ls -l /dev/disk/by-id/
 ```bash
 qm set vmid -backup=no -sata0 /dev/disk/by-id/hddid
 ```
-> Workaround to add additional drives (use at your own risk)
+ - Workaround to add additional drives (use at your own risk)
 Edit vm configuration file
 ```bash
 nano /etc/pve/qemu-server/vmid.conf
